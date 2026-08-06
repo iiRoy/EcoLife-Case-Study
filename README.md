@@ -31,6 +31,23 @@ The system includes separate native applications for Android and iOS, on-device 
 
 ---
 
+## Project User Manual
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1ocuMxwf9O5aK-DyhkRg7Yn4bBX9B75Wb/preview">
+    <img src="https://img.shields.io/badge/Watch_Project_Preview-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch the EpiCentro project pitch on Google Drive" />
+  </a>
+</p>
+
+<p align="center">
+  Open the external video to see EcoLife's interface and main user flows.
+</p>
+
+> [!NOTE]
+> The video is hosted on Google Drive and opens in a separate viewer. Public access depends on the sharing permissions configured for the file.
+
+---
+
 ## Source Code Access
 
 <p align="center">
